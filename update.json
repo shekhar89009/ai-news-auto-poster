@@ -1,11 +1,11 @@
 {
-  "version": "2.2.0",
-  "download_url": "https://github.com/shekhar89009/ai-news-auto-poster/releases/download/v2.2.0/ai-news-auto-poster.zip",
+  "version": "2.3.0",
+  "download_url": "https://github.com/shekhar89009/ai-news-auto-poster/releases/download/v2.3.0/ai-news-auto-poster.zip",
   "homepage": "https://github.com/shekhar89009/ai-news-auto-poster",
   "author": "News Daily Hai",
   "requires": "5.3",
   "requires_php": "7.2",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "description": "<p>Category-wise scheduled auto-posting of news using RSS or NewsData.io and free Gemini/Groq AI APIs.</p>",
-  "changelog": "<h4>2.2.0</h4><ul><li>One-click 7-category preset: 3 posts/day at 9 AM, 3 PM, 7 PM, no repeated category or time</li></ul><h4>2.1.0</h4><ul><li>Responsive redesigned category cards</li><li>Per-day AM/PM time picker and weekly Auto-plan</li><li>NewsData.io support per category</li><li>Multiple API keys with rotation</li></ul>"
+  "changelog": "<h4>2.3.0</h4><ul><li>Admin interface now in English</li><li>Preset works for any number of categories and shows the detected count; sub-categories supported</li><li>Compact Auto-plan box; time pickers appear only after a day is selected</li><li>Enable all / Disable all buttons</li><li>Fix: self-update check</li></ul>"
 }
